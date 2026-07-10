@@ -15,7 +15,7 @@ This repository contains the complete portfolio of programming assignments, desi
 
 ## Folder Structure
 ```text
-DigitalNurture_AbhiRam/
+DigitalNurture_charansaipakala/
 ├── README.md
 ├── LICENSE
 ├── Module-1-DesignPatterns/
